@@ -227,4 +227,3 @@ def main():
     with open(output_file , "wb") as f:
         f.write(decrypted_data)
 
-main()
